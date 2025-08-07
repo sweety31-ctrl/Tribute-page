@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tribute to Dr. A.P.J. Abdul Kalam</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-color: #e5e5e5;
+    }
+    header {
+      background-color: #2e8b57;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      background: rgb(255, 255, 255);
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #157a48;
+    }
+    .quote {
+      font-style: italic;
+      text-align: center;
+      margin: 20px 0;
+      color: #555;
+    }
+    img {
+      width: 100%;
+      max-width: 400px;
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+    }
+    .timeline {
+      margin-top: 30px;
+    }
+    .event {
+      background-color: #e0f7e9;
+      margin: 10px 0;
+      padding: 10px;
+      border-left: 5px solid #2e8b57;
+    }
+    footer {
+      background-color: #2e8b57;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+    @media (max-width: 600px) {
+      header, section, footer {
+        padding: 15px;
+      }
+      img {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Dr. A.P.J. Abdul Kalam</h1>
+  <p><h1>Missile Man of India | Visionary Leader | People's President</h1></p>
+</header>
+
+<section>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/A.P.J_Abdul_Kalam.jpg" alt="Dr. Kalam">
+  <img src="C:\Users\User\OneDrive\Desktop\apj-abdul-kalam.jpg"" alt="Dr. A.P.J. Abdul Kalam" style="width:100%; max-width:400px; display:block; margin:20px auto; border-radius:10px;">
+
+  
+  <h2>Early Life</h2>
+  <p>Born in Rameswaram, Tamil Nadu, in 1931, Dr. Kalam rose from humble beginnings to become one of India's most respected scientists and leaders.</p>
+
+  <h2>Scientific Contributions</h2>
+  <p>He led India's missile development programs and played a key role in the Pokhran-II nuclear tests.</p>
+
+  <div class="quote"><b>"Dream is not that which you see while sleeping, it is something that does not let you sleep."</b></div>
+
+  <h2>Interactive Timeline</h2>
+  <div class="timeline" id="timeline"></div>
+</section>
+
+<footer>
+  <p>“A leader must have vision and passion, and not be afraid of any problem.” – Dr. A.P.J. Abdul Kalam</p>
+</footer>
+
+<script>
+  const events = [
+    { year: 1931, text: "Born in Rameswaram, Tamil Nadu" },
+    { year: 1960, text: "Joined DRDO as a scientist" },
+    { year: 1980, text: "Led India's SLV-III satellite launch" },
+    { year: 1998, text: "Played key role in Pokhran-II nuclear tests" },
+    { year: 2002, text: "Became 11th President of India" },
+    { year: 2015, text: "Passed away while delivering a lecture at IIM Shillong" }
+  ];
+
+  const timelineDiv = document.getElementById("timeline");
+  events.forEach(event => {
+    const div = document.createElement("div");
+    div.className = "event";
+    div.innerHTML = `<strong>${event.year}</strong>: ${event.text}`;
+    timelineDiv.appendChild(div);
+  });
+</script>
+
+</body>
+</html>
